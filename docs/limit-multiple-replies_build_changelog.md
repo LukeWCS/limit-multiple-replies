@@ -1,3 +1,7 @@
+### 1.1.1
+* Release (2026-06-14)
+* Fix: Version Constraint für Composer Installer in `composer.json` auf `^1.0 || ^2.0` korrigiert.
+
 ### 1.1.0
 * Release (2026-04-15)
 * Fix: Im ACP Modul konnte "Wartezeit zwischen zwei Beiträgen:" leer gespeichert werden.
